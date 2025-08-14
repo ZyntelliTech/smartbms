@@ -1,0 +1,27 @@
+# Smart BMS - 16S100A 
+- 3 to 16 Li-ion cells in series
+- Continuous current: 70-100A (depending on used MOSFETs and heat sink)
+- Cell types: LiFePO4, Li-ion NMC and others (customizable)
+- Measurements
+  - Cell voltages
+  - Pack voltage
+  - Pack current
+  - Pack (2x), MOSFET and shunt temperatures
+- Based on Texas Instruments bq76952
+- Integrated high-side MOSFET switch and current sensor
+- Espressif ESP32-C3 microcontroller
+- Communication interfaces:
+  - CAN
+  - RS-485 (connector shared with CAN)
+  - USB (CDC-ACM and JTAG)
+  - USART
+  - I2C
+  - Bluetooth Low Energy
+  - WiFi
+- Hardware features
+  - 4-layer PCB
+  - M5 screw terminals
+  - Heat sink at back side
+- Applications
+  - Off-grid storage
+  - Light-electric vehicles (LEV)
